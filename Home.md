@@ -1,1 +1,1 @@
-Welcome to the project.mecchaMoney wiki!
+右のメニューから選んでね♡
